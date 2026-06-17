@@ -1,0 +1,13 @@
+[project]
+name = "sdlc-orchestration-engine"
+version = "0.1.0"
+description = "Dependency-aware SDLC orchestration engine for Jira, GitHub, and AWS-aware workflows."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "python-dateutil>=2.8.2",
+]
+
+[project.scripts]
+execute-jira-story = "sdlc_engine.commands:main"

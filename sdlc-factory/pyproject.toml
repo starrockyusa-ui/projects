@@ -1,0 +1,11 @@
+[project]
+name = "sdlc-factory"
+version = "0.1.0"
+description = "Enterprise SDLC factory scaffolding for Jira, GitHub, and AWS automation."
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+execute-jira-story = "sdlc_factory.cli:main"

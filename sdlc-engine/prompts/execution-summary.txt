@@ -1,0 +1,14 @@
+SDLC Engine Execution Summary
+
+Story: {{story_key}}
+Title: {{title}}
+Classification: {{classification}}
+Status: {{status}}
+Execution result: {{result}}
+PR URL: {{pr_url}}
+
+Dependencies:
+{{dependencies}}
+
+Notes:
+{{notes}}

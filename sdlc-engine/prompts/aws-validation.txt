@@ -1,0 +1,6 @@
+AWS Architecture Validation Rules
+
+- Do not create duplicate shared resources.
+- Use platform-level VPC, RDS, S3, IAM, and networking resources.
+- Reject infra stories that create resources already marked as shared.
+- When story is classified as PLATFORM or INFRA, validate resource reuse.

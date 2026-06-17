@@ -1,0 +1,47 @@
+name: SDLC Factory Pipeline
+
+on:
+  workflow_dispatch:
+  issues:
+    types: [opened, edited, reopened]
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  sdlc-factory:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: python -m pip install requests
+
+      - name: Fetch Jira context via MCP
+        run: |
+          echo "Fetching Jira epic/story via MCP..."
+
+      - name: Validate dependency graph
+        run: |
+          echo "Validating dependencies..."
+
+      - name: Run AI code generation
+        run: |
+          echo "Generating code artifacts..."
+
+      - name: Create PR
+        run: |
+          echo "Creating pull request..."
+
+      - name: Trigger CI validation
+        run: |
+          echo "Running CI validation..."
+
+      - name: Update Jira
+        run: |
+          echo "Updating Jira status and comments..."
